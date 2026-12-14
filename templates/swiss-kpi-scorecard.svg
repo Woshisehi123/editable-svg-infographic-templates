@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350">
+  <g id="layer-background">
+    <rect width="1080" height="1350" fill="#FAF9F6" />
+  </g>
+  <g id="layer-accents">
+    <line x1="72" y1="220" x2="1008" y2="220" stroke="#E5E3DC" stroke-width="1.5" />
+    <line x1="72" y1="1250" x2="1008" y2="1250" stroke="#E5E3DC" stroke-width="1.5" />
+  </g>
+  <g id="layer-cards">
+    <rect x="72" y="268" width="448" height="448" rx="16" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1.5" />
+    <rect x="560" y="268" width="448" height="448" rx="16" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1.5" />
+    <rect x="72" y="756" width="448" height="448" rx="16" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1.5" />
+    <rect x="560" y="756" width="448" height="448" rx="16" fill="#FFFFFF" stroke="#E5E3DC" stroke-width="1.5" />
+    <rect x="112" y="644" width="310" height="10" rx="5" fill="#18181B" />
+    <rect x="600" y="644" width="268" height="10" rx="5" fill="#18181B" />
+    <rect x="112" y="1132" width="340" height="10" rx="5" fill="#18181B" />
+    <rect x="600" y="1132" width="292" height="10" rx="5" fill="#18181B" />
+  </g>
+  <g id="layer-text" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" fill="#18181B">
+    <text x="72" y="102" font-size="16" font-weight="600" letter-spacing="1.6" fill="#71717A">WEEKLY PERFORMANCE SCORECARD</text>
+    <text x="72" y="164" font-size="44" font-weight="600">Q4 Growth &amp; Activation Snapshot</text>
+    <text x="112" y="336" font-size="15" font-weight="600" fill="#71717A">01 · QUALIFIED LEADS</text>
+    <text x="112" y="438" font-size="72" font-weight="600">142</text>
+    <text x="112" y="502" font-size="22" fill="#52525B">+18.3% week over week from organic search</text>
+    <text x="600" y="336" font-size="15" font-weight="600" fill="#71717A">02 · ACTIVATION RATE</text>
+    <text x="600" y="438" font-size="72" font-weight="600">41.8%</text>
+    <text x="600" y="502" font-size="22" fill="#52525B">First clean export completed within 5 minutes</text>
+    <text x="112" y="824" font-size="15" font-weight="600" fill="#71717A">03 · NET RETENTION</text>
+    <text x="112" y="926" font-size="72" font-weight="600">108%</text>
+    <text x="112" y="990" font-size="22" fill="#52525B">Expansion across agency reporting accounts</text>
+    <text x="600" y="824" font-size="15" font-weight="600" fill="#71717A">04 · COST PER LEAD</text>
+    <text x="600" y="926" font-size="72" font-weight="600">$19.40</text>
+    <text x="600" y="990" font-size="22" fill="#52525B">Down $4.20 after retiring low-intent ad sets</text>
+    <text x="72" y="1296" font-size="16" fill="#71717A">4-Layer Editable SVG 1.1 · editinfographi.online</text>
+  </g>
+</svg>
